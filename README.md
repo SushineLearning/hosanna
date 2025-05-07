@@ -9,7 +9,7 @@
 <br/>
 <br/>
   
-# setochka
+# MasterThesis_LS_DeepLearning
 
 <div align="center">
     
